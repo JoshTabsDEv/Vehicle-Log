@@ -1,0 +1,24 @@
+# Copy this to .env.local for local development
+# For Vercel, add these in Project Settings → Environment Variables
+
+# Database Configuration (Digital Ocean MySQL)
+# Get these from your Digital Ocean Droplet or Managed Database
+DATABASE_HOST=your_digital_ocean_host
+# For Digital Ocean Managed Database, this is usually your database hostname
+# For Droplets, use the public IP or private hostname
+DATABASE_PORT=25060
+# Digital Ocean Managed Database typically uses port 25060 (SSL)
+# Or use 3306 for standard MySQL connections
+DATABASE_USER=your_mysql_user
+DATABASE_PASSWORD=your_mysql_password
+DATABASE_NAME=vehicle_log
+
+# NextAuth Configuration
+NEXTAUTH_URL=http://localhost:3000
+# For production, use: https://your-app.vercel.app
+NEXTAUTH_SECRET=generate-with-openssl-rand-base64-32
+
+# Google OAuth
+GOOGLE_CLIENT_ID=your_google_client_id
+GOOGLE_CLIENT_SECRET=your_google_client_secret
+
